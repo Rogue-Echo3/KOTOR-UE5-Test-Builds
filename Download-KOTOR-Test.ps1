@@ -29,18 +29,18 @@ function Test-KotorExtraction($zip,$destination){
  if($count -lt 1){throw 'The archive has no game files.'}
 }
 try {
- $version='9790'
+ $version='9791'
  $base=[IO.Path]::GetFullPath($env:KOTOR_BUILD_DOWNLOAD_ROOT)
- $cache=Join-Path $base 'KOTOR-9790-Downloads'
+ $cache=Join-Path $base 'KOTOR-9791-Downloads'
  New-Item -ItemType Directory -Path $cache -Force | Out-Null
  Assert-KotorOrdinaryPath $cache
  Add-Type -AssemblyName System.IO.Compression.FileSystem
- Write-Host 'KOTOR UE5 Windows test build 9790'
+ Write-Host 'KOTOR UE5 Windows test build 9791'
  Write-Host 'Downloading the release manifest from GitHub...'
- $manifest=Invoke-RestMethod -Uri 'https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9790/build-manifest-9790.json'
- if($manifest.build -ne $version -or $manifest.zip_name -ne 'KOTOR-UE5-Test-9790-Windows.zip' -or $manifest.parts.Count -lt 1 -or $manifest.parts.Count -gt 20){throw 'Unexpected release manifest.'}
+ $manifest=Invoke-RestMethod -Uri 'https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9791/build-manifest-9791.json'
+ if($manifest.build -ne $version -or $manifest.zip_name -ne 'KOTOR-UE5-Test-9791-Windows.zip' -or $manifest.parts.Count -lt 1 -or $manifest.parts.Count -gt 20){throw 'Unexpected release manifest.'}
  foreach($part in $manifest.parts){
-  if([IO.Path]::GetFileName($part.name) -ne $part.name -or $part.name -notmatch '^KOTOR-UE5-Test-9790-Windows\.zip\.\d{3}$' -or $part.url -notlike 'https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9790/*'){throw 'Unexpected download filename or location.'}
+  if([IO.Path]::GetFileName($part.name) -ne $part.name -or $part.name -notmatch '^KOTOR-UE5-Test-9791-Windows\.zip\.\d{3}$' -or $part.url -notlike 'https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9791/*'){throw 'Unexpected download filename or location.'}
   $file=Join-Path $cache $part.name
   $valid=(Test-Path -LiteralPath $file) -and (Get-Item -LiteralPath $file).Length -eq $part.bytes
   if($valid){$valid=(Get-KotorSha $file) -eq $part.sha256}
@@ -62,11 +62,11 @@ try {
   Write-Host 'Verifying the complete ZIP...'
   if((Get-KotorSha $zip) -ne $manifest.zip_sha256){throw 'Complete ZIP checksum failed.'}
  }
- $destination=Join-Path $base 'Play-9790'
- $game=Join-Path $destination 'KOTOR-UE5-Test-9790'
- $complete=Join-Path $destination '.extraction-complete-9790.txt'
+ $destination=Join-Path $base 'Play-9791'
+ $game=Join-Path $destination 'KOTOR-UE5-Test-9791'
+ $complete=Join-Path $destination '.extraction-complete-9791.txt'
  if(!(Test-Path -LiteralPath $complete)){
-  if(Test-Path -LiteralPath $destination){throw 'Play-9790 already exists without a completed extraction. Put this helper in a new empty folder and run it there; your existing files have not been changed.'}
+  if(Test-Path -LiteralPath $destination){throw 'Play-9791 already exists without a completed extraction. Put this helper in a new empty folder and run it there; your existing files have not been changed.'}
   Write-Host 'Extracting the game. This may take a few minutes...'
   Add-Type -AssemblyName System.IO.Compression.FileSystem
   [IO.Compression.ZipFile]::ExtractToDirectory($zip,$destination)
@@ -90,7 +90,7 @@ try {
   Write-Host 'Temporary downloads removed. Your game and saves are kept.'
  }catch{Write-Host ('The game is verified, but some temporary downloads could not be removed: '+$_.Exception.Message) -ForegroundColor Yellow}
  Write-Host ''
- Write-Host 'Ready. Double-click Start KOTOR Test.cmd in the folder that opens.'
+ Write-Host 'Ready. Double-click KOTOR UE5 Playtest.exe in the folder that opens.'
  Write-Host 'Personal saves and logs will stay inside the game UserData folder.'
  Invoke-Item -LiteralPath $game
  exit 0
