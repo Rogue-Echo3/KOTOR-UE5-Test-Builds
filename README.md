@@ -25,3 +25,20 @@ To retain Classic campaign saves, copy **UserData/Saved/SaveGames** from the old
 The project owner confirmed permission for integration and test distribution.
 This notice does not grant others a general redistribution license. See the
 packaged notices for details.
+
+## Previous build
+
+[TEST9790 release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9790)
+
+TEST9790 repairs three KOTOR 1 playtest reports:
+
+Restores friendly nonlethal duelists after the match, with old story-state recovery.
+Frames the Hutt's face in close dialogue shots.
+Expands usable Taris doorway travel, including Upper City North/South, with wall-clearance checks.
+
+## Bug reports
+
+Use the [bug-report form](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/issues/new?template=bug-report.yml).
+Include TEST9791, the area, steps, expected/actual behavior and screenshots or a
+short video. The latest log is in **UserData/Saved/Logs**. Remove private details
+before uploading it.
