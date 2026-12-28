@@ -4,7 +4,23 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: Version 0.1.97
+## Latest build — Version 0.1.98
+
+[Download the 0.1.98 launcher ZIP](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9799/KOTOR-UE5-Launcher-0.1.98.zip) **for an existing 0.1.97 installation**. The download is about 875 KB.
+
+1. Close the game and launcher.
+2. Open the ZIP and copy **KOTOR UE5 Playtest.exe** and **BUILD_INFO.json** into your existing game folder beside **KOTOR_UE5.exe**. Replace both files when prompted.
+3. Open **KOTOR UE5 Playtest.exe** and check that it shows **0.1.98**.
+
+This is a one-time manual update. For future supported releases, choose **Update & Play** to download, verify and install the update, then start the game. You can also choose **Play current version**. The launcher can update itself and keeps your saves and Jedi Academy setup in place.
+
+The manifest and numbered download part are for the launcher. Players only need the launcher ZIP for this step.
+
+[Release notes](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9799) · [Campaign controls](CampaignControls.md)
+
+For a new installation, start with [TEST9791](#base-installation-test9791) and follow the updates below in order through 0.1.97 before copying the 0.1.98 launcher files.
+
+## Previous update — Version 0.1.97
 
 [Download Update-Helper-9798.zip](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9798/Update-Helper-9798.zip) for **Version 0.1.96**. Close the game and launcher, extract the helper, run **Update KOTOR Test.cmd** and enter your existing game folder. The update downloads about 136 MB and preserves saves. Allow 1 GB of free space.
 
