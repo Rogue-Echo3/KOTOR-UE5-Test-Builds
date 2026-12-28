@@ -4,7 +4,17 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: Version 0.1.95
+## Latest build: Version 0.1.96
+
+[Download Update-Helper-9797.zip](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9797/Update-Helper-9797.zip) for **Version 0.1.95**. Close the launcher and game, extract the helper, run **Update KOTOR Test.cmd** and enter your existing game folder. Allow 10 GB of temporary free space. The update reuses installed content and preserves saves.
+
+[Release notes](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9797) · [Campaign controls](CampaignControls.md)
+
+F10 switches combat mode during eligible encounters. In JKA, Tab cycles nearby armed leaders, Esc pauses and a locked door offers numbered actions. The optional mode needs a local Jedi Academy installation.
+
+For a fresh installation, start with [TEST9791](#base-installation-test9791) and apply the updates in order, from TEST9792 through 0.1.92, 0.1.93, 0.1.94, 0.1.95 and 0.1.96.
+
+## Previous update: Version 0.1.95
 
 [Download Version 0.1.95](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9796). Apply this update to Version 0.1.94 with **Update-Helper-9796.zip**. It adds outdoor shadows and sun rays, restores F10 switching in eligible campaign fights, and shows the selected mode where journal updates appear.
 
