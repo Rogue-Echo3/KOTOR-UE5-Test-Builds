@@ -4,7 +4,15 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: Version 0.1.92
+## Latest build: Version 0.1.94
+
+[Download Version 0.1.94](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9795). Apply the update to Version 0.1.93. Play sets up JKA automatically when it finds your Jedi Academy installation. It asks for the GameData folder if needed. The campaign starts in Classic, and F10 switches modes during eligible fights. Both modes use the Academy navigation icons.
+
+## Previous update: Version 0.1.93
+
+[Download Version 0.1.93](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9794). Apply this update to Version 0.1.92 using **Update-Helper-9794.zip**. It adds moving clouds and fixed sunlight to 17 campaign maps.
+
+## Previous update: Version 0.1.92
 
 [Download Version 0.1.92](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9793). Apply the update to TEST9792. To try JKA combat in the campaign, enable it in the launcher, then load your usual save. Press **F10** near an eligible fight to switch modes and **U** for Equipment. Return to Classic before saving.
 
