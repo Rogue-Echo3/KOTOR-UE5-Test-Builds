@@ -1,12 +1,24 @@
 # Campaign keyboard and mouse guide
 
-These are the defaults for the local UE5 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+These are the defaults for the Version 0.1.97 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+
+## JKA exploration
+
+With the optional OpenJK component running, press **F10** during normal play, even on a quiet street. The blue “JKA mode is on” message confirms the selection. The game keeps the selection across areas for this session. Press F10 again to restore Classic.
+
+- Move with **WASD**. A and D strafe. Move the mouse to look. Use **Tab** to change the party leader.
+- Aim at a person or object and use **E** or **left click**.
+- Press **G** to throw the selected grenade toward the crosshair. Press **B** to toggle stealth. Entering stealth requires the Stealth skill, an equipped stealth unit and no active combat.
+- **Space** pauses during exploration and releases the pointer. **Escape** opens options. Dialogue and minigames keep their normal controls.
+- Eligible encounters open the JKA combat view paused. Click **Resume** or press **Esc**. After a win, exploration resumes automatically. Scripted events and unsupported fights keep their normal campaign rules.
+
+The JKA columns below describe the controls during a fight.
 
 ## Switching modes and leaders
 
 | Key | Classic | Campaign JKA |
 |---|---|---|
-| F10 | Enter JKA in an eligible fight | Return to Classic with the current leader |
+| F10 | Select JKA during exploration or an eligible fight | Return to Classic with the current leader |
 | Tab | Cycle the party leader | Cycle nearby living, armed party members without restarting the encounter |
 | Space or Pause | Pause or resume | Space jumps |
 | Escape | Options, back or close | Pause and show the cursor, or resume |
@@ -14,7 +26,7 @@ These are the defaults for the local UE5 campaign. In-game rebinding and reverse
 | Left click on Resume | Resume | Resume |
 | F4 / F5 | Quick save / quick load when allowed | Switch back to Classic first |
 
-F10 needs the optional OpenJK component running. Enter with a lightsaber, vibroblade or blaster and one to four ordinary hostiles in sight on the same floor within 13.5 m. Finish queued actions, land and close menus first. Scripted encounters can require Classic. JKA starts paused. One party member fights under your control at a time. The others stay in place until you switch or resume Classic. If the party switch has just started, let the next leader appear before pressing F10.
+The automatic combat switch requires a lightsaber, vibroblade or blaster and one to four ordinary hostiles in sight on the same floor within 13.5 m. Finish queued actions, land and close menus first. Scripted encounters can require Classic. JKA starts paused. One party member fights under your control at a time. The others stay in place until you switch or resume Classic. If the party switch has just started, let the next leader appear before pressing F10.
 
 ## Movement and actions
 
@@ -28,11 +40,12 @@ F10 needs the optional OpenJK component running. Enter with a lightsaber, vibrob
 | Right mouse | Hold to look | Secondary attack, including saber throw when available |
 | Ctrl / Caps Lock | Hold to look / toggle free look | — |
 | Left mouse | Select a target, interact or click an action | Swing or fire. Click controls while paused |
-| Q / E | Previous / next target | Q opens or closes the Force wheel. E casts the selected power |
+| Q / E | Previous / next target | Q opens or closes the Force wheel. E interacts |
 | Mouse wheel | Use the action arrows to cycle choices | Cycle attack, including regular Attack |
 | Alt + wheel | — | Cycle learned Force powers |
 | F | Cancel combat | Cast selected Force power |
-| G | Toggle stealth | Interact with a nearby targeted object or person |
+| G | Toggle stealth | Throw a grenade |
+| B | Unassigned | Stealth is available outside combat |
 | R | Default interaction | — |
 | V | Toggle solo mode | — |
 | X | Weapon flourish | OpenJK taunt |
@@ -52,11 +65,19 @@ F10 needs the optional OpenJK component running. Enter with a lightsaber, vibrob
 | 7 | Place a mine | — |
 | Shift + 1 through 7 | Cycle that slot | — |
 
-### JKA doors
+### JKA doors and containers
 
-When the blue action row appears under a nearby locked door, its numbers override the combat shortcuts. Press **1** to attack the lock, **2** to attempt Security or **3** to plant the selected proximity mine. You can also pause with Escape and click a button. Use G to try the normal door interaction, including tutorial overrides. The blue row stays on the selected door while you move the pointer. These actions hand control to Classic for the interaction and its animation. Press F10 again when the encounter allows it.
+Walk up to a lock and aim at it. With the blue action row visible, the first three number keys act on the lock. Outside that context they keep their usual functions. Use **Tab** to change leaders before starting. The leader uses their own skills and weapon.
 
-Security uses the current leader's training and skill bonus. The check uses a d20 in combat and 20 outside combat. Story restrictions and keys still apply. The lock check does not spend a Security Spike. Computer spikes used by terminals are separate. A proximity mine needs Demolitions, a usable kit and a free mine slot. It arms on the floor in front of the leader. It does not breach a door. Use Classic for existing floor traps and other interactions outside ordinary fights.
+| Key | Icon | Action |
+|---|---|---|
+| **1** | Weapon | Bash. Each attack rolls to hit and does weapon damage. Try again after recovery if the lock holds. |
+| **2** | Lock | Attempt Security. Stand still during the gesture. Training is required to pick a lock. The campaign uses a d20 in combat and 20 outside combat. This action does not spend a Security Spike. |
+| **3** | Mine | Plant the selected mine on the lock. You need trained Demolitions, a usable kit and a free mine slot. Stand still for two seconds. Moving early cancels placement. Once the blue countdown appears, you can move away. The charge detonates three seconds later, spends one kit and opens the lock. |
+
+Use **E** for normal interactions, including tutorial overrides, opening an unlocked door and searching a container after breaking its lock. Breaking a container lock leaves its contents available. Story locks and key requirements still apply. Computer spikes used by terminals are separate.
+
+While exploring, **Shift + 7** cycles available mine kits. **7** places a regular proximity mine on the ground. Use **3** on the blue lock row for a timed blast. **G** throws a grenade.
 
 ## Screens and dialogue
 
@@ -70,12 +91,12 @@ Security uses the current leader's training and skill bonus. The check uses a d2
 | Left click, Space or Enter during speech | Advance one skippable line |
 | 1 through 9 or click on a reply | Select a dialogue answer. Space or Enter also accepts a sole reply |
 
-Opening the full map or options leaves JKA. Editing equipment or character data can also return you to Classic. Escape cannot skip a conversation.
+Opening the map or options and editing equipment or character data can interrupt the combat view. JKA exploration resumes when you regain control. Escape cannot skip a conversation.
 
 ## Minigames
 
 Use the on-screen choices in Pazaak. Swoop racing uses A and D or the arrow keys to steer and Space or left click for the action. In the turret, aim with the mouse, WASD or arrows and fire with Space or left click. Escape opens the minigame pause or exit controls where supported.
 
-## How the supplied Academy chart differs
+## Differences from KOTOR Academy
 
-Academy shows a hold-Q item wheel, release to use, 2 through 7 for six slots, and a held number plus wheel to change a slot. The installed Academy quick-slot file stores selections per character. In this UE5 campaign Q is still the Force wheel. G interacts and the mouse wheel changes attacks. The chart's dedicated block, sprint, dash, holster, jetpack, grenade and saber-style shortcuts are not campaign bindings.
+Academy shows a hold-Q item wheel, release to use, 2 through 7 for six slots, and a held number plus wheel to change a slot. The installed Academy quick-slot file stores selections per character. In this UE5 campaign Q is still the Force wheel. E interacts, G throws a grenade, B toggles stealth outside combat and the mouse wheel changes attacks. The chart's dedicated block, sprint, dash, holster, jetpack and saber-style shortcuts are not campaign bindings.

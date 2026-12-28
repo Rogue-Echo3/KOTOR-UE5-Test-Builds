@@ -4,15 +4,19 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: Version 0.1.96
+## Latest build: Version 0.1.97
 
-[Download Update-Helper-9797.zip](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9797/Update-Helper-9797.zip) for **Version 0.1.95**. Close the launcher and game, extract the helper, run **Update KOTOR Test.cmd** and enter your existing game folder. Allow 10 GB of temporary free space. The update reuses installed content and preserves saves.
+[Download Update-Helper-9798.zip](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9798/Update-Helper-9798.zip) for **Version 0.1.96**. Close the game and launcher, extract the helper, run **Update KOTOR Test.cmd** and enter your existing game folder. The update downloads about 136 MB and preserves saves. Allow 1 GB of free space.
 
-[Release notes](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9797) · [Campaign controls](CampaignControls.md)
+[Release notes](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9798) · [Campaign controls](CampaignControls.md)
 
-F10 switches combat mode during eligible encounters. In JKA, Tab cycles nearby armed leaders, Esc pauses and a locked door offers numbered actions. The optional mode needs a local Jedi Academy installation.
+Press **F10** to switch to JKA during exploration or an eligible encounter. **Tab** changes leaders, **E** interacts, **G** throws grenades and **B** toggles stealth. Aim at a locked door or container and use **1** to bash, **2** for Security or **3** to place a timed charge. JKA needs a local Jedi Academy installation.
 
-For a fresh installation, start with [TEST9791](#base-installation-test9791) and apply the updates in order, from TEST9792 through 0.1.92, 0.1.93, 0.1.94, 0.1.95 and 0.1.96.
+For a fresh installation, start with [TEST9791](#base-installation-test9791) and apply the updates in order through TEST9792, 0.1.92, 0.1.93, 0.1.94, 0.1.95, 0.1.96 and 0.1.97.
+
+## Previous update: Version 0.1.96
+
+[Download Version 0.1.96](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9797). Apply **Update-Helper-9797.zip** to Version 0.1.95. This update introduced ocean and fountain water, outdoor lighting adjustments and JKA party switching.
 
 ## Previous update: Version 0.1.95
 
