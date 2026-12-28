@@ -4,7 +4,11 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: TEST9792
+## Latest build: Version 0.1.92
+
+[Download Version 0.1.92](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9793). Apply the update to TEST9792. To try JKA combat in the campaign, enable it in the launcher, then load your usual save. Press **F10** near an eligible fight to switch modes and **U** for Equipment. Return to Classic before saving.
+
+## Previous update: TEST9792
 
 [Download the TEST9792 update](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9792). Extract the ZIP and run **Update KOTOR Test.cmd**. Enter the folder containing **KOTOR UE5 Playtest.exe** from TEST9791. The update verifies the new files and keeps your saves in place.
 
