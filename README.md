@@ -4,7 +4,13 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: TEST9791
+## Latest build: TEST9792
+
+[Download the TEST9792 update](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9792). Extract the ZIP and run **Update KOTOR Test.cmd**. Enter the folder containing **KOTOR UE5 Playtest.exe** from TEST9791. The update verifies the new files and keeps your saves in place.
+
+In the optional arena, use **F10** to switch combat modes and **U** for Equipment. The arena and Classic campaign use separate save profiles.
+
+## Base installation: TEST9791
 
 This Windows playtest adds an optional OpenJK combat arena to the normal launcher. The Classic campaign is available through ordinary Play. The OpenJK preview runs in the arena and has a separate save profile.
 
@@ -39,6 +45,6 @@ Expands usable Taris doorway travel, including Upper City North/South, with wall
 ## Bug reports
 
 Use the [bug-report form](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/issues/new?template=bug-report.yml).
-Include TEST9791, the area, steps, expected/actual behavior and screenshots or a
+Include your build number, the area, steps, expected/actual behavior and screenshots or a
 short video. The latest log is in **UserData/Saved/Logs**. Remove private details
 before uploading it.
