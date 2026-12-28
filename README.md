@@ -4,7 +4,11 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build: Version 0.1.94
+## Latest build: Version 0.1.95
+
+[Download Version 0.1.95](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9796). Apply this update to Version 0.1.94 with **Update-Helper-9796.zip**. It adds outdoor shadows and sun rays, restores F10 switching in eligible campaign fights, and shows the selected mode where journal updates appear.
+
+## Previous update: Version 0.1.94
 
 [Download Version 0.1.94](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9795). Apply the update to Version 0.1.93. Play sets up JKA automatically when it finds your Jedi Academy installation. It asks for the GameData folder if needed. The campaign starts in Classic, and F10 switches modes during eligible fights. Both modes use the Academy navigation icons.
 
