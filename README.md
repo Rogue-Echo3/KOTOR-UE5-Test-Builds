@@ -4,7 +4,17 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.1.99
+## Latest build — Version 0.2.0
+
+Close the game and choose **Update & Play** in the launcher. From 0.1.99 the update downloads 0.18 GB. Allow 4 GB of free space. Keep the earlier game files in place.
+
+Look out the windows on the Endar Spire and the Leviathan bridge, and check out the new daylight in the Taris apartments. The update also fixes dark impact marks in Lower City apartments and reduces unnecessary shadow casting in the North apartments.
+
+[Version 0.2.0 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9801) · [Campaign controls](CampaignControls.md)
+
+The 0.1.98 launcher installs the 0.1.99 update first. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.1.99
 
 **Already on 0.1.98?** Close the game, open **KOTOR UE5 Playtest** and select **Update & Play**. Allow about 30 GB of free space during the update. The launcher downloads the parts, verifies them and updates itself. Keep your existing installation and saves.
 
