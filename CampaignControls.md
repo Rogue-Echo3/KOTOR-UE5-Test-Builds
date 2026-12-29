@@ -1,13 +1,15 @@
 # Campaign keyboard and mouse guide
 
-These are the defaults for the Version 0.1.97 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+These are the defaults for the Version 0.1.99 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
 
 ## JKA exploration
 
 With the optional OpenJK component running, press **F10** during normal play, even on a quiet street. The blue “JKA mode is on” message confirms the selection. The game keeps the selection across areas for this session. Press F10 again to restore Classic.
 
 - Move with **WASD**. A and D strafe. Move the mouse to look. Use **Tab** to change the party leader.
-- Aim at a person or object and use **E** or **left click**.
+- Aim at a person or object and press **E**. **Left click** swings or fires the equipped weapon. Practice shots outside encounters do no damage.
+- JKA shows five numbered slots. Hold **1–5** and scroll to change a selection. Tap **2**, **3** or **4** during exploration to use the selected medical item, support item or mine. **F** uses the selected learned Force power. The blue lock row temporarily takes over **1–3**.
+- **Z** cycles available sword attacks or single-saber forms. Dual sabers and saber staffs follow the equipped weapons.
 - Press **G** to throw the selected grenade toward the crosshair. Press **B** to toggle stealth. Entering stealth requires the Stealth skill, an equipped stealth unit and no active combat.
 - **Space** pauses during exploration and releases the pointer. **Escape** opens options. Dialogue and minigames keep their normal controls.
 - Eligible encounters open the JKA combat view paused. Click **Resume** or press **Esc**. After a win, exploration resumes automatically. Scripted events and unsupported fights keep their normal campaign rules.
@@ -34,7 +36,7 @@ The automatic combat switch requires a lightsaber, vibroblade or blaster and one
 |---|---|---|
 | W / S | Forward / back | Forward / back |
 | A / D | Pan the camera | Strafe left / right |
-| Z / C | Strafe left / right | C crouches |
+| Z / C | Strafe left / right | Z cycles supported melee options. C crouches |
 | Shift | Walk | Walk |
 | Mouse movement | Move pointer | Aim and look |
 | Right mouse | Hold to look | Secondary attack, including saber throw when available |
@@ -56,11 +58,11 @@ The automatic combat switch requires a lightsaber, vibroblade or blaster and one
 
 | Key | Classic | Campaign JKA |
 |---|---|---|
-| 1 | Attack or bash | Power Attack if learned |
-| 2 | Offensive Force power or Security | Flurry if learned |
-| 3 | Grenade | Critical Strike if learned |
-| 4 | Friendly Force power | — |
-| 5 | Medical item | — |
+| 1 | Attack or bash | Hold and scroll to select a Force power |
+| 2 | Offensive Force power or Security | Hold and scroll to select a medical item |
+| 3 | Grenade | Hold and scroll to select a support item |
+| 4 | Friendly Force power | Hold and scroll to select a mine |
+| 5 | Medical item | Hold and scroll to select a grenade |
 | 6 | Other support item | — |
 | 7 | Place a mine | — |
 | Shift + 1 through 7 | Cycle that slot | — |

@@ -4,7 +4,15 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.1.98
+## Latest build — Version 0.1.99
+
+**Already on 0.1.98?** Close the game, open **KOTOR UE5 Playtest** and select **Update & Play**. Allow about 30 GB of free space during the update. The launcher downloads the parts, verifies them and updates itself. Keep your existing installation and saves.
+
+[Release notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9800) · [Campaign controls](CampaignControls.md)
+
+For a fresh install, start with [TEST9791](#base-installation-test9791) and follow the updates in order through 0.1.97. Install the 0.1.98 launcher below once, then use **Update & Play**.
+
+## Previous update — Version 0.1.98
 
 [Download the 0.1.98 launcher ZIP](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9799/KOTOR-UE5-Launcher-0.1.98.zip) **for an existing 0.1.97 installation**. The download is about 875 KB.
 
