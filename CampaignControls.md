@@ -1,6 +1,6 @@
 # Campaign keyboard and mouse guide
 
-These are the defaults for the Version 0.2.0 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+These are the defaults for the Version 0.2.1 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
 
 ## JKA exploration
 

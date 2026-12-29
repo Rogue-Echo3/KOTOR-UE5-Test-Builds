@@ -4,15 +4,19 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.2.0
+## Latest build — Version 0.2.1
 
-Close the game and choose **Update & Play** in the launcher. From 0.1.99 the update downloads 0.18 GB. Allow 4 GB of free space. Keep the earlier game files in place.
+Close the game and choose **Update & Play** in the launcher. From 0.2.0 the download is 150.2 MB. Allow 4 GB of free space and keep the earlier game files in place.
 
-Look out the windows on the Endar Spire and the Leviathan bridge, and check out the new daylight in the Taris apartments. The update also fixes dark impact marks in Lower City apartments and reduces unnecessary shadow casting in the North apartments.
+This update targets walking stutters when companions turn around, search for a route or encounter a blocked path. It also limits repeated path requests from stuck NPCs. Some areas can still show a shadow performance warning on entry.
 
-[Version 0.2.0 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9801) · [Campaign controls](CampaignControls.md)
+[Version 0.2.1 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9802) · [Campaign controls](CampaignControls.md)
 
-The 0.1.98 launcher installs the 0.1.99 update first. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.2.0
+
+[Version 0.2.0](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9801) added moving ships and laser fire outside the Endar Spire and a patrol outside the Leviathan bridge. It also updated daylight in the Taris apartments, fixed dark floor marks in Lower City apartments and reduced unnecessary shadow casting in the North apartments.
 
 ## Previous update — Version 0.1.99
 
