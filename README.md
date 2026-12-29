@@ -4,15 +4,19 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.2.1
+## Latest build — Version 0.2.2
 
-Close the game and choose **Update & Play** in the launcher. From 0.2.0 the download is 150.2 MB. Allow 4 GB of free space and keep the earlier game files in place.
+Close the game and choose **Update & Play** in the launcher. From 0.2.1 the download is 150.2 MB. Allow 4 GB of free space and keep the earlier game files in place.
 
-This update targets walking stutters when companions turn around, search for a route or encounter a blocked path. It also limits repeated path requests from stuck NPCs. Some areas can still show a shadow performance warning on entry.
+This update reduces CPU and memory allocation overhead during movement and script execution. It also spreads ambient route searches across frames on Kashyyyk's Great Walkway. Visual settings are unchanged.
 
-[Version 0.2.1 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9802) · [Campaign controls](CampaignControls.md)
+[Version 0.2.2 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9803) · [Campaign controls](CampaignControls.md)
 
 Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.2.1
+
+[Version 0.2.1](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9802) reduced repeated path requests from blocked NPCs and companions.
 
 ## Previous update — Version 0.2.0
 
