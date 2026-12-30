@@ -1,6 +1,6 @@
 # Campaign keyboard and mouse guide
 
-These are the defaults for the Version 0.2.1 campaign. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+This guide covers the original campaign defaults and the 0.3.2 blaster controls. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
 
 ## JKA exploration
 
@@ -8,6 +8,7 @@ With the optional OpenJK component running, press **F10** during normal play, ev
 
 - Move with **WASD**. A and D strafe. Move the mouse to look. Use **Tab** to change the party leader.
 - Aim at a person or object and press **E**. **Left click** swings or fires the equipped weapon. Practice shots outside encounters do no damage.
+- With a blaster equipped in JKA, hold **right mouse** to aim over your shoulder. Release to widen the view. Press **Z** to switch between **Single** (click for each shot) and **Repeat** (hold left mouse). Repeat follows the weapon's usual cadence. Keep the muzzle clear of cover. Attack rolls still determine hits and damage.
 - JKA shows five numbered slots. Hold **1–5** and scroll to change a selection. Tap **2**, **3** or **4** during exploration to use the selected medical item, support item or mine. **F** uses the selected learned Force power. The blue lock row temporarily takes over **1–3**.
 - **Z** cycles available sword attacks or single-saber forms. Dual sabers and saber staffs follow the equipped weapons.
 - Press **G** to throw the selected grenade toward the crosshair. Press **B** to toggle stealth. Entering stealth requires the Stealth skill, an equipped stealth unit and no active combat.
@@ -36,10 +37,10 @@ The automatic combat switch requires a lightsaber, vibroblade or blaster and one
 |---|---|---|
 | W / S | Forward / back | Forward / back |
 | A / D | Pan the camera | Strafe left / right |
-| Z / C | Strafe left / right | Z cycles supported melee options. C crouches |
+| Z / C | Strafe left / right | Z switches blaster fire mode or cycles supported melee options. C crouches |
 | Shift | Walk | Walk |
 | Mouse movement | Move pointer | Aim and look |
-| Right mouse | Hold to look | Secondary attack, including saber throw when available |
+| Right mouse | Hold to look | Hold to aim a blaster. Secondary attack with other weapons, including saber throw when available |
 | Ctrl / Caps Lock | Hold to look / toggle free look | — |
 | Left mouse | Select a target, interact or click an action | Swing or fire. Click controls while paused |
 | Q / E | Previous / next target | Q opens or closes the Force wheel. E interacts |
