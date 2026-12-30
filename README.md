@@ -13,7 +13,7 @@ Close the game and choose **Update & Play** in the launcher. From 0.3.0 the down
 
 [Version 0.3.1 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9805) · [Campaign controls](CampaignControls.md)
 
-Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
 
 ## Previous update — Version 0.3.0
 
@@ -44,7 +44,7 @@ This update reduces CPU and memory allocation overhead during movement and scrip
 
 [Release notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9800) · [Campaign controls](CampaignControls.md)
 
-For a fresh install, start with [TEST9791](#base-installation-test9791) and follow the updates in order through 0.1.97. Install the 0.1.98 launcher below once, then use **Update & Play**.
+For a fresh install, start with [TEST9791](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and follow the updates in order through 0.1.97. Install the 0.1.98 launcher below once, then use **Update & Play**.
 
 ## Previous update — Version 0.1.98
 
@@ -60,7 +60,7 @@ The manifest and numbered download part are for the launcher. Players only need 
 
 [Release notes](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9799) · [Campaign controls](CampaignControls.md)
 
-For a new installation, start with [TEST9791](#base-installation-test9791) and follow the updates below in order through 0.1.97 before copying the 0.1.98 launcher files.
+For a new installation, start with [TEST9791](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and follow the updates below in order through 0.1.97 before copying the 0.1.98 launcher files.
 
 ## Previous update — Version 0.1.97
 
@@ -70,7 +70,7 @@ For a new installation, start with [TEST9791](#base-installation-test9791) and f
 
 Press **F10** to switch to JKA during exploration or an eligible encounter. **Tab** changes leaders, **E** interacts, **G** throws grenades and **B** toggles stealth. Aim at a locked door or container and use **1** to bash, **2** for Security or **3** to place a timed charge. JKA needs a local Jedi Academy installation.
 
-For a fresh installation, start with [TEST9791](#base-installation-test9791) and apply the updates in order through TEST9792, 0.1.92, 0.1.93, 0.1.94, 0.1.95, 0.1.96 and 0.1.97.
+For a fresh installation, start with [TEST9791](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply the updates in order through TEST9792, 0.1.92, 0.1.93, 0.1.94, 0.1.95, 0.1.96 and 0.1.97.
 
 ## Previous update: Version 0.1.96
 
