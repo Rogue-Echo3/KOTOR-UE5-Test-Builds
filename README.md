@@ -91,37 +91,17 @@ For a fresh installation, start with [TEST9791](#base-installation-test9791) and
 
 In the optional arena, use **F10** to switch combat modes and **U** for Equipment. The arena and Classic campaign use separate save profiles.
 
-## Base installation: TEST9791
-
-This Windows playtest adds an optional OpenJK combat arena to the normal launcher. The Classic campaign is available through ordinary Play. The OpenJK preview runs in the arena and has a separate save profile.
-
-1. Download [Download-Helper-9791.zip](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/download/test-9791/Download-Helper-9791.zip), extract it into a new empty folder, and run **Download KOTOR Test.cmd**. It verifies the download and extracted files before cleaning up its temporary ZIP files.
-2. Run **KOTOR UE5 Playtest.exe**. To try the new mode, select **OpenJK combat preview**, then click **Play**.
-3. Select the **GameData** folder of your installed Jedi Academy copy when prompted. The launcher installs the OpenJK bridge and shows its progress. **Copy preview status** lets you share the result or any error.
-
 The optional OpenJK archive contains the bridge binaries, license and corresponding source. Jedi Academy game data comes from the player's installation.
 
 To retain Classic campaign saves, copy **UserData/Saved/SaveGames** from the old game folder into the new one.
 
 ## Visual credits
 
-- [Revamped FX](https://deadlystream.com/files/file/2581-revamped-fx/), by Olegkuz1997.
-- [Vurt's KotOR Visual Resurgence](https://www.nexusmods.com/kotor/mods/1730), by vurt.
-- [KotOR 1 Remastered AI Upscaled Cutscenes](https://www.nexusmods.com/kotor/mods/1306), by Naelavok.
+- [KOTORAcademy] by ShaolinGhost 
 
 The project owner confirmed permission for integration and test distribution.
 This notice does not grant others a general redistribution license. See the
 packaged notices for details.
-
-## Previous build
-
-[TEST9790 release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9790)
-
-TEST9790 repairs three KOTOR 1 playtest reports:
-
-Restores friendly nonlethal duelists after the match, with old story-state recovery.
-Frames the Hutt's face in close dialogue shots.
-Expands usable Taris doorway travel, including Upper City North/South, with wall-clearance checks.
 
 ## Bug reports
 
