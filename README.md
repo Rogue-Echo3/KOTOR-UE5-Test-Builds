@@ -4,15 +4,24 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.2.2
+## Latest build — Version 0.3.0
 
-Close the game and choose **Update & Play** in the launcher. From 0.2.1 the download is 150.2 MB. Allow 4 GB of free space and keep the earlier game files in place.
+Close the game and choose **Update & Play** in the launcher. From 0.2.2 the download is 1553.4 MB. Allow 8 GB of free space and keep the earlier game files in place.
+
+- Campaign now uses the redesigned menus, character creator, equipment, workbench, maps and loading screens. F3 opens text, contrast and motion options.
+- Classic and JKA share the updated gear, robe fitting and hilt selection. F10 switches combat modes with Jedi Academy configured.
+- Jedi can learn 23 additional Force power ranks through progression. Existing characters keep their choices. The new powers use the campaign combat rules in Classic and the included updated OpenJK bridge in JKA.
+- Keep a backup of older saves before saving with new items or powers. The expanded effects pass follows separately.
+
+[Version 0.3.0 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9804) · [Campaign controls](CampaignControls.md)
+
+Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.2.2
 
 This update reduces CPU and memory allocation overhead during movement and script execution. It also spreads ambient route searches across frames on Kashyyyk's Great Walkway. Visual settings are unchanged.
 
 [Version 0.2.2 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9803) · [Campaign controls](CampaignControls.md)
-
-Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [base installation steps](#base-installation-test9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
 
 ## Previous update — Version 0.2.1
 
