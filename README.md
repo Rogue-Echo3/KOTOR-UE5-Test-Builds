@@ -4,17 +4,25 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.3.2
+## Latest build — Version 0.3.3
 
-Close the game and choose **Update & Play** in the launcher. From 0.3.1 the download is 176.3 MB. Allow 8 GB of free space and keep the earlier game files in place.
+Close the game and choose **Update & Play** in the launcher. From 0.3.2 the download is 331.0 MB. Allow 8 GB of free space and keep the earlier game files in place.
+
+- Choose **Original** or **Academy** during character creation. The 30 original looks remain available and 35 Academy heads add new faces and hairstyles.
+- Each Academy head has a matching player portrait in Classic and JKA. The creator now shows a closer, more level view of the face.
+- Existing saves keep their original character appearance. Companion portraits, standard clothing and underwear are unchanged.
+
+[Version 0.3.3 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9807) · [Campaign controls](CampaignControls.md)
+
+Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.3.2
 
 - In JKA mode, blasters now use an over-the-shoulder camera. Hold right mouse to aim, use left mouse to fire and press Z to switch between single and repeat fire. Attacks still use the usual combat rolls.
 - Restored transparent edges on Taris floor marks and made shaded doors easier to see in the Upper City, Lower City and Undercity.
 - The launcher now creates a permanent **KOTOR UE5** desktop shortcut. Check the installed version in the launcher.
 
 [Version 0.3.2 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9806) · [Campaign controls](CampaignControls.md)
-
-Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
 
 ## Previous update — Version 0.3.1
 

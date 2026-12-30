@@ -1,6 +1,10 @@
 # Campaign keyboard and mouse guide
 
-This guide covers the original campaign defaults and the 0.3.2 blaster controls. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+This guide covers the Campaign defaults in 0.3.3. In-game rebinding and reversed mouse buttons can change Classic controls. The separate Combat Lab and KOTOR Academy have different defaults.
+
+## Character creation
+
+On the appearance screen, choose **Original** or **Academy**. Click a tab, press **Tab**, or use either controller shoulder button to switch sets. Browse with the on-screen arrows, **Left** and **Right**, or the **D-pad**. The party portrait updates as you browse. Choose **OK** to keep your selection.
 
 ## JKA exploration
 
