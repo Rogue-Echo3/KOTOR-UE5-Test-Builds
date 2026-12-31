@@ -4,17 +4,28 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.3.4
+## Latest build — Version 0.3.5
 
-Close the game and choose **Update & Play** in the launcher. From 0.3.3 the download is 262.4 MB. Allow 8 GB of free space and keep the earlier game files in place.
+Close the game and choose **Update & Play** in the launcher. From 0.3.4 the download is 419.4 MB. Allow 8 GB of free space and keep the earlier game files in place.
+
+- Visit Yavin Station and Sleheyron from the Ebon Hawk galaxy map once normal interplanetary travel is available. On Sleheyron, keep 500 credits for the docking fee. Visit the cantina and talk to Vima and Bogga to begin their quest line.
+- Explore the Yavin surface through Suvam's quest dialogue. The station includes a merchant and working airlocks. Sleheyron includes the cantina, Czerka labs, Aratech compound, estate and rescue areas.
+- Recruit Vima Sunrider through her story in Classic or JKA. She has a dedicated appearance, portrait, equipment and powers. Her recruitment is saved with your party.
+- Updated the destination lighting and skies, integrated Saul Karath's repaired uniform, and removed the opaque square behind the gold level-up marker.
+
+This is a playtest. Keep a separate manual save before traveling. Testing covered individual story checkpoints, flights and party saves. It did not cover every dialogue branch or a continuous playthrough. Some creatures and equipment use substitute visuals.
+
+[Version 0.3.5 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9809) · [Campaign controls](CampaignControls.md)
+
+Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.3.4
 
 - Updated Republic and Sith soldiers, plus the nine companions' models and personal outfits, in Classic and JKA.
 - HK-47 and T3-M4 have new party portraits. The other seven companions keep their existing portraits.
 - Corrected movement, swoop and transit tutorial prompts. First-use lessons now wait their turn, respect the tutorial setting and remember dismissals.
 
 [Version 0.3.4 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9808) · [Campaign controls](CampaignControls.md)
-
-Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
 
 ## Previous update — Version 0.3.3
 
