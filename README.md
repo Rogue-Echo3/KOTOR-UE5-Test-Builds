@@ -4,9 +4,20 @@ Windows playtests of our KOTOR 1 project in Unreal Engine 5.8. This repository
 provides packaged game downloads and bug reporting; editable project files are
 kept in a separate private repository.
 
-## Latest build — Version 0.3.5
+## Latest build — Version 0.3.6
 
-Close the game and choose **Update & Play** in the launcher. From 0.3.4 the download is 419.4 MB. Allow 8 GB of free space and keep the earlier game files in place.
+Close the game and choose **Update & Play** in the launcher. From 0.3.5 the download is 380.6 MB. Allow 8 GB of free space and keep the earlier game files in place.
+
+- In Classic and JKA, you can pursue Bastila's non-romantic redemption path while dating or committed to Vima. Your dialogue choices still determine the outcome.
+- Fixed a missing setup script for Vima on campaign maps. Existing saves require no conversion.
+
+Tested from staged Star Forge surrender checkpoints in both combat modes. This is a focused dialogue fix. A continuous campaign and the ending were not tested.
+
+[Version 0.3.6 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9810) · [Campaign controls](CampaignControls.md)
+
+Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
+
+## Previous update — Version 0.3.5
 
 - Visit Yavin Station and Sleheyron from the Ebon Hawk galaxy map once normal interplanetary travel is available. On Sleheyron, keep 500 credits for the docking fee. Visit the cantina and talk to Vima and Bogga to begin their quest line.
 - Explore the Yavin surface through Suvam's quest dialogue. The station includes a merchant and working airlocks. Sleheyron includes the cantina, Czerka labs, Aratech compound, estate and rescue areas.
@@ -16,8 +27,6 @@ Close the game and choose **Update & Play** in the launcher. From 0.3.4 the down
 This is a playtest. Keep a separate manual save before traveling. Testing covered individual story checkpoints, flights and party saves. It did not cover every dialogue branch or a continuous playthrough. Some creatures and equipment use substitute visuals.
 
 [Version 0.3.5 notes and update files](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9809) · [Campaign controls](CampaignControls.md)
-
-Launchers from 0.1.98 onward install the intermediate updates in order. For a fresh install, follow the [TEST9791 base release](https://github.com/Rogue-Echo3/KOTOR-UE5-Test-Builds/releases/tag/test-9791) and apply updates through 0.1.97, then install the 0.1.98 launcher once.
 
 ## Previous update — Version 0.3.4
 
